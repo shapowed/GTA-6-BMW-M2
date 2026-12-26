@@ -24,6 +24,14 @@ The installer only reads your game files and never changes them. A few tables be
 - The BMW caps also appear on other Übermacht cars that use the same caps.
 - Reversing lights are not confirmed.
 
+## Changes
+**1.1.0**
+- Fixed spikes shooting out of the wheels when you see the car from far away
+- The mirrors are bright instead of dark
+- The BMW wheel caps stay on with every ready-made setup
+
+Updating from 1.0.0: run **INSTALL.cmd** from the new download. If you also have my M5, update both.
+
 ## Made with AI
 Directed and checked in the game by shapowed. The conversion work, installer and scripts were made with Claude (Anthropic).
 
