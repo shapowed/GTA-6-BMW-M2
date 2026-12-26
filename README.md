@@ -6,7 +6,7 @@ Replaces the Cypher with a 2019 BMW M2 Competition: working headlights, brake li
 ## What you need
 - Your own copy of GTA VI, version 1.0.2.1, story mode
 - VODKA or [VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)
-- [VISE](https://github.com/letilav0/VISE) 0.9.10, installed in the VODKA folder
+- [VISE](https://github.com/letilav0/VISE) 1.0.1, installed in the VODKA folder
 
 ## Install
 1. Click the green **Code** button above, then **Download ZIP**, and unzip it.
@@ -16,21 +16,35 @@ Replaces the Cypher with a 2019 BMW M2 Competition: working headlights, brake li
 
 To take the car out again, double-click **UNINSTALL.cmd**.
 
-The installer only reads your game files and never changes them. A few tables belong to the game, so they are not in this download: the installer reads them from your own game and adds only our changes. Anything it replaces in the VODKA folder is backed up first.
+The installer only reads your game files and never changes them. Some tables and all shop parts belong to the game, so they are not in this download: the installer reads them from your own game and adds only our changes. Anything it replaces in the VODKA folder is backed up first.
 
 ## Good to know
 - Every Cypher in the game becomes the M2.
+- Hoods and bash bars in the shop are still shaped for the Cypher.
 - It works together with my [BMW M5](https://github.com/shapowed/GTA-6-BMW-M5). Install them in any order.
 - The BMW caps also appear on other Übermacht cars that use the same caps.
 - Reversing lights are not confirmed.
 
+## In the mod shops
+![BMW M2 from behind with the round steel exhaust, carbon ducktail and carbon trim](rear.jpg)
+
+- **Exhausts:** round steel tips (standard), carbon wrapped tips, or one carbon piece around both tips, in the game's own metal and with the game's exhaust colours
+- **Rear:** carbon ducktail and carbon trim with fins come with the car; four other wings and two other diffusers fit too
+- **Body:** splitters, canards, side skirts and roof scoops now follow the M2's shape
+- What you pick in a shop stays. Take a part off and the standard one comes back.
+
 ## Changes
+**1.2.0**
+- New exhausts, carbon ducktail and carbon rear trim
+- 30 shop parts fitted to the M2
+- The Track Racing Setup no longer pushes the wheels out of the body
+
 **1.1.0**
 - Fixed spikes shooting out of the wheels when you see the car from far away
 - The mirrors are bright instead of dark
 - The BMW wheel caps stay on with every ready-made setup
 
-Updating from 1.0.0: run **INSTALL.cmd** from the new download. If you also have my M5, update both.
+Updating from an older version: run **INSTALL.cmd** from the new download. If you also have my M5, update both.
 
 ## Made with AI
 Directed and checked in the game by shapowed. The conversion work, installer and scripts were made with Claude (Anthropic).
