@@ -6,7 +6,7 @@ Replaces the Cypher with a 2019 BMW M2 Competition: working headlights, brake li
 ## What you need
 - Your own copy of GTA VI, version 1.0.2.1, story mode
 - VODKA or [VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)
-- [VISE](https://github.com/letilav0/VISE) 1.0.1, installed in the VODKA folder
+- [VISE](https://github.com/letilav0/VISE) 1.0.1 or newer, installed in the VODKA folder
 
 ## Install
 1. Click the green **Code** button above, then **Download ZIP**, and unzip it.
@@ -34,6 +34,10 @@ The installer only reads your game files and never changes them. Some tables and
 - What you pick in a shop stays. Take a part off and the standard one comes back.
 
 ## Changes
+**1.2.1**
+- Works with VISE 1.1.0 too: it no longer turns the tail lights dark
+- The shop's exhaust flames now come out of the four pipes
+
 **1.2.0**
 - New exhausts, carbon ducktail and carbon rear trim
 - 30 shop parts fitted to the M2

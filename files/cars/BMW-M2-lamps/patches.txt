@@ -1,0 +1,3 @@
+# BMW M2: its own lamps, game version 1.0.2.1
+levels.rpf	0x10dffe6220	65536	car\10dffe6220.bin
+levels.rpf	0x10dfff2060	31832	car\10dfff2060.bin
